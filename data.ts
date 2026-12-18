@@ -24,14 +24,13 @@ export interface Person {
 }
 
 export const officers: Person[] = [
-
   {
-    name: "Armaan Raina",
-    role: "Cofounder, President",
-    image: "/images/team/armaani.webp",
-    bio: "Armaan is a senior double majoring in Computer Science and Statistics. He cofounded the club alongside Rayan and Will, mainly focusing on decoding algorithms, general device design, and grant writing.",
-    email: "araina3@ncsu.edu",
-    linkedin: "armaanraina/",
+    name: "Emery Meyer",
+    role: "President",
+    image: "/images/team/Wemery.jpeg",
+    bio: "Emery is a senior in Molecular and Structural Biochemistry and a Caldwell Fellow. As President, he leads Neurotech and drives the growth of the club, from building partnerships to expanding its reach on campus and beyond. He also co-founded the NeuroAccess Alliance, a 501(c)(3) nonprofit focused on making brain-computer interface technology more accessible.",
+    email: "eumeyer@ncsu.edu",
+    linkedin: "emery-meyer-50bb81273/",
   },
   {
     name: "Rayan Rao",
@@ -42,36 +41,40 @@ export const officers: Person[] = [
     linkedin: "rayan-rao-4737b421a/",
   },
   {
+    name: "Andrew Oliver",
+    role: "Coordination Chair, Treasurer",
+    image: "/images/team/Wandrew.png",
+    bio: "Andrew is a Junior studying integrative physiology and neurobiology. As the coordination chair and treasurer of Neurotech, he is in charge of aligning the club's operations with our partners and collaborators, and he oversees the club's finances. He currently works in the Neuromuscular Rehabilitation Engineering Laboratory (NREL) at NC State, and serves as the scholarship chair for his fraternity. As a co-founder of the NeuroAccess Alliance 501(c)(3), he works to pool talent and funding, aiding the wider neuroscience community.",
+    email: "alolive3@ncsu.edu",
+    linkedin: "andrew-oliver-951666271/",
+  },
+];
+
+export interface Alumnus {
+  name: string;
+  role: string;
+  image: string;
+  graduated: string;
+}
+
+export const alumni: Alumnus[] = [
+  {
+    name: "Armaan Raina",
+    role: "Cofounder, President",
+    image: "/images/team/armaani.webp",
+    graduated: "December 2026",
+  },
+  {
     name: "Will Sammons",
     role: "Cofounder, Treasurer, Hardware Lead",
     image: "/images/team/salmon.webp",
-    bio: "Will is a junior in the Electrical and Computer Engineering dual degree program. He is a cofounder and head of hardware for Neurotech, and leads the development and use of the technology behind the club.",
-    email: "twsammon@ncsu.edu",
-    linkedin: "will-sammons-7196a42b5/",
-  },
-  {
-    name: "Emery Meyer",
-    role: "Outreach Chair",
-    image: "/images/team/Wemery.jpeg",
-    bio: "Emery is a senior in Molecular and Structural Biochemistry and a Caldwell Fellow. As Chair of Operations, he leads outreach and drives the growth of Neurotech, from building partnerships to expanding the club’s reach on campus and beyond. He also co-founded the NeuroAccess Alliance, a 501(c)(3) nonprofit focused on making brain-computer interface technology more accessible.",
-    email: "eumeyer@ncsu.edu",
-    linkedin: "emery-meyer-50bb81273/",
-  },
-  {
-    name: "Andrew Oliver",
-    role: "Coordination Chair",
-    image: "/images/team/Wandrew.png",
-    bio: "Andrew is a Junior studying integrative physiology and neurobiology. As the coordination chair of Neurotech, he is in charge of aligning the club's operations with our partners and collaborators. He currently works in the Neuromuscular Rehabilitation Engineering Laboratory (NREL) at NC State, and serves as the scholarship chair for his fraternity. As a co-founder of the NeuroAccess Alliance 501(c)(3), he works to pool talent and funding, aiding the wider neuroscience community.",
-    email: "alolive3@ncsu.edu",
-    linkedin: "andrew-oliver-951666271/",
+    graduated: "December 2026",
   },
   {
     name: "Peter Carter",
     role: "Software Engineer Lead",
     image: "/images/team/pdcarter.jfif",
-    bio: "Peter is a senior in Computer Science with a minor in Mathematics. He leads software related projects such as the EEG visualizer and maintains the club's website. ",
-    email: "pdcarter@ncsu.edu",
-    linkedin: "pdcarter726",
+    graduated: "December 2026",
   },
 ];
 

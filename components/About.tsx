@@ -1,6 +1,6 @@
 import { Link } from "../router";
-import { advisors, collaborators, officers } from "../data";
-import type { Person } from "../data";
+import { advisors, alumni, collaborators, officers } from "../data";
+import type { Alumnus, Person } from "../data";
 import { PageHead, Photo } from "./parts";
 
 const pillars = [
@@ -34,7 +34,7 @@ export function Mission() {
       <section>
         <div className="wrap sec-pad">
           <div className="eyebrow" style={{ paddingBottom: 24 }}>Keep exploring</div>
-          <Link className="rowl sm" to="team"><span className="t">Team</span><span className="d">Our leadership and faculty advisor.</span><span className="a">→</span></Link>
+          <Link className="rowl sm" to="team"><span className="t">Team</span><span className="d">Our leadership, faculty advisor and alumni.</span><span className="a">→</span></Link>
           <Link className="rowl sm last" to="collaborators"><span className="t">Collaborators</span><span className="d">Companies, partners and community groups we work with.</span><span className="a">→</span></Link>
         </div>
       </section>
@@ -56,14 +56,25 @@ function PersonRow({ p }: { p: Person }) {
   );
 }
 
+function AlumniRow({ p }: { p: Alumnus }) {
+  return (
+    <div className="row">
+      <div className="pic"><img src={p.image} alt={p.name} loading="lazy" decoding="async" /></div>
+      <div className="who"><b>{p.name}</b><span>{p.role}</span></div>
+      {p.graduated ? <p className="bio">Graduated {p.graduated}</p> : null}
+    </div>
+  );
+}
+
 export function Team() {
   return (
     <>
-      <PageHead section="About Us" sectionTo="mission" title="Team" lead="The officers and advisor behind Neurotech at NC State." />
+      <PageHead section="About Us" sectionTo="mission" title="Team" lead="The officers, advisor and alumni behind Neurotech at NC State." />
       <div className="wrap">
         <nav className="jump-nav" aria-label="On this page">
           <a className="jump" href="#leadership">Leadership</a>
           <a className="jump" href="#advisors">Advisors</a>
+          <a className="jump" href="#alumni">Alumni</a>
         </nav>
       </div>
       <section className="sr">
@@ -84,6 +95,14 @@ export function Team() {
           <div className="block">
             <div className="head"><span className="num">02</span><h2>Advisors</h2></div>
             <div className="list">{advisors.map((p) => <PersonRow key={p.name} p={p} />)}</div>
+          </div>
+        </div>
+      </section>
+      <section id="alumni">
+        <div className="wrap">
+          <div className="block">
+            <div className="head"><span className="num">03</span><h2>Alumni</h2></div>
+            <div className="list">{alumni.map((p) => <AlumniRow key={p.name} p={p} />)}</div>
           </div>
         </div>
       </section>
