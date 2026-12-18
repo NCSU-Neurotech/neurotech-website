@@ -206,8 +206,8 @@ export function EventDetail({ id }: { id: string }) {
             <span className="eyebrow red" style={{ display: "block", paddingBottom: 16 }}>Gallery</span>
             <div className="gallery">
               {e.gallery.length > 0
-                ? e.gallery.map((g) => <Photo key={g.src} src={g.src} alt={g.alt} height={300} />)
-                : [0, 1, 2, 3, 4].map((n) => <Photo key={n} label={e.past ? "Event photos coming soon" : "Photos after the event"} height={300} />)}
+                ? e.gallery.map((g) => <Photo key={g.src} src={g.src} alt={g.alt} height={200} />)
+                : [0, 1, 2, 3, 4].map((n) => <Photo key={n} label={e.past ? "Event photos coming soon" : "Photos after the event"} height={200} />)}
             </div>
           </div>
         </section>
