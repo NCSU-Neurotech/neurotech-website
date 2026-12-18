@@ -250,7 +250,7 @@ export const events: EventInfo[] = [
   {
     id: "acm-showcase",
     title: "End of Year Showcase",
-    summary: "Neurotech project teams present a year of work to faculty and guests, in partnership with ACM at NC State.",
+    summary: "Neurotech project teams present a semester of work to faculty and guests, in partnership with the Association for Computing Machinery (ACM) at NC State.",
     status: "Past",
     past: true,
     month: "Nov 2026",
@@ -260,8 +260,8 @@ export const events: EventInfo[] = [
     where: "Engineering Building 2, Room 3211 · Centennial Campus",
     image: "/images/showcase/room.webp",
     about:
-      "Our project teams presented the work they have been building all year to a room of observers and professors. Held in partnership with ACM at NC State (the Association for Computing Machinery), the showcase capped off a successful year of ideation.",
-    rowNote: "In partnership with ACM at NC State",
+      "Our project teams presented the work they have been building all semester to a room of observers and professors. Held in partnership with the Association for Computing Machinery (ACM) at NC State, the showcase capped off a successful year of ideation.",
+    rowNote: "In partnership with the Association for Computing Machinery (ACM)",
     gallery: [
       { src: "/images/showcase/room.webp", alt: "Students, faculty and guests gathered around project demos at the showcase" },
       { src: "/images/showcase/eeg-demo.webp", alt: "A team showing a live EEG demo with a 3D printed EEG cap and the EEG Visualizer on screen" },
