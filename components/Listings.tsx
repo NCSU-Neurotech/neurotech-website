@@ -182,7 +182,7 @@ export function EventDetail({ id }: { id: string }) {
               <span className="btn-r" style={{ alignSelf: "flex-start", opacity: 0.6, cursor: "not-allowed" }} aria-disabled="true">Signups Closed</span>
             ) : e.signupHref ? (
               <a className="btn-r" style={{ alignSelf: "flex-start" }} href={e.signupHref} target="_blank" rel="noopener noreferrer">Sign Up</a>
-            ) : (
+            ) : e.past ? null : (
               <Link className="btn-r" style={{ alignSelf: "flex-start" }} to="contact#message">Request Details</Link>
             )}
             <Link className="ul bk" style={{ alignSelf: "flex-start" }} to="events">← All Events</Link>
