@@ -10,7 +10,7 @@ export const socials = [
 ];
 
 export const meetings = [
-  { day: "Wednesday", time: "6:00 – 8:00 PM", where: "Engineering Building 3, Room 2240 · Centennial Campus" },
+  { day: "Monday", time: "6:00 – 8:00 PM", where: "Engineering Building 3, Room 2240 · Centennial Campus" },
   { day: "Friday", time: "2:00 – 4:00 PM", where: "Engineering Building 3, Room 2220 · Centennial Campus" },
 ];
 
@@ -127,13 +127,25 @@ export const collaborators = [
     name: "NCSU Entrepreneurship Department",
     href: "https://entrepreneurship.ncsu.edu",
     kind: "University partner",
-    logo: "/images/collaborations/ncsu_logo.webp",
+    logo: "/images/collaborations/entrepreneurship.png",
   },
   {
     name: "Brain Vision",
     href: "https://brainvision.com",
     kind: "Company",
     logo: "/images/collaborations/brainvision_logo.jfif",
+  },
+  {
+    name: "NCSU Electrical & Computer Engineering",
+    href: "https://ece.ncsu.edu",
+    kind: "University partner",
+    logo: "/images/collaborations/ece_logo.png",
+  },
+  {
+    name: "NeuroAccess Alliance",
+    href: "https://neuroaccessalliance.com",
+    kind: "Nonprofit partner",
+    logo: "/images/collaborations/naa_logo.png",
   },
 ];
 
@@ -222,6 +234,8 @@ export interface EventInfo {
   rowNote: string;
   /** When set, the event page shows a "Sign Up" button linking here instead of "Request Details". */
   signupHref?: string;
+  /** When true, the event page shows a disabled "Signups Closed" button instead of the sign-up link. */
+  signupClosed?: boolean;
   /** Add entries to fill in the schedule section; `[]` shows a "coming soon" state, leave undefined to hide it. */
   schedule?: { time: string; title: string; note?: string }[];
   /** Photos from the event, e.g. { src: "/images/events/fall-hackathon/1.jpg", alt: "..." }; `[]` shows placeholders. */
@@ -250,6 +264,7 @@ export const events: EventInfo[] = [
     rowNote: "Neurotech at NCSU Hackathon · Limited to 100 participants",
     signupHref:
       "https://docs.google.com/forms/d/e/1FAIpQLSfCnI8rzSDeDh-FJGuLkuV6yd-MKSro8X15SfhOMApO-3LrLg/viewform?usp=dialog",
+    signupClosed: true,
     schedule: [],
     gallery: [],
     stats: [
@@ -261,7 +276,10 @@ export const events: EventInfo[] = [
       { name: "ANT Neuro", href: "https://www.ant-neuro.com/", logo: "/images/ant-visit/ant-logo.webp" },
       { name: "NeuroPawn", href: "https://www.neuropawn.tech/", logo: "/images/collaborations/neuropawn-logo.png" },
       { name: "Brain Vision", href: "https://brainvision.com", logo: "/images/collaborations/brainvision_logo.jfif" },
-      { name: "Entrepreneurship Department", href: "https://entrepreneurship.ncsu.edu", logo: "/images/collaborations/ncsu_logo.webp" },
+      { name: "Synaptive", href: "https://synaptiveltd.co.uk", logo: "/images/collaborations/synaptive_logo.jfif" },
+      { name: "NeuroAccess Alliance", href: "https://neuroaccessalliance.com", logo: "/images/collaborations/naa_logo.png" },
+      { name: "Entrepreneurship Department", href: "https://entrepreneurship.ncsu.edu", logo: "/images/collaborations/entrepreneurship.png" },
+      { name: "Electrical & Computer Engineering", href: "https://ece.ncsu.edu", logo: "/images/collaborations/ece_logo.png" },
     ],
   },
   {
@@ -274,7 +292,7 @@ export const events: EventInfo[] = [
     day: "25–26",
     when: "April 25–26, 2026",
     who: "5 teams, 47 participants",
-    where: "NC State campus",
+    where: "NC State Albright Entrepreneurship Lab",
     image: "/images/spring-hackathon/lecture1.webp",
     about:
       "The Spring School 2026 hackathon was a huge success! We saw a fantastic turnout from students eager to dive into brain-computer interfaces, with teams collaborating late into the night to design, build, and demo creative neurotech projects. Thank you to everyone who participated, mentored, and helped make this weekend possible, we can't wait to do it again!",
@@ -293,14 +311,14 @@ export const events: EventInfo[] = [
       { src: "/images/spring-hackathon/3rdplace.webp", alt: "Third place team" },
     ],
     stats: [
-      { label: "Attendees", value: "42", note: "Students from 3 universities" },
+      { label: "Attendees", value: "47", note: "Students from 3 universities" },
       { label: "Teams", value: "5", note: "Built over two days" },
       { label: "Total prizes", value: "$4000"}
     ],
     sponsors: [
       { name: "g.tec", href: "https://www.gtec.at/", logo: "/images/collaborations/g-tec-logo.svg" },
       { name: "NeuroPawn", href: "https://www.neuropawn.tech/", logo: "/images/collaborations/neuropawn-logo.png" },
-      { name: "Entrepreneurship Department", href: "https://entrepreneurship.ncsu.edu", logo: "/images/collaborations/ncsu_logo.webp" },
+      { name: "Entrepreneurship Department", href: "https://entrepreneurship.ncsu.edu", logo: "/images/collaborations/entrepreneurship.png" },
       { name: "Hilltop Home", href: "https://hilltophome.org", logo: "/images/collaborations/hilltop-logo.webp" },
     ],
   },

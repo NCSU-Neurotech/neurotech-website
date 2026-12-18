@@ -178,7 +178,9 @@ export function EventDetail({ id }: { id: string }) {
               <div><dt>Who can attend</dt><dd>{e.who}</dd></div>
               {e.where && <div><dt>Where</dt><dd>{e.where}</dd></div>}
             </dl>
-            {e.signupHref ? (
+            {e.signupClosed ? (
+              <span className="btn-r" style={{ alignSelf: "flex-start", opacity: 0.6, cursor: "not-allowed" }} aria-disabled="true">Signups Closed</span>
+            ) : e.signupHref ? (
               <a className="btn-r" style={{ alignSelf: "flex-start" }} href={e.signupHref} target="_blank" rel="noopener noreferrer">Sign Up</a>
             ) : (
               <Link className="btn-r" style={{ alignSelf: "flex-start" }} to="contact#message">Request Details</Link>
