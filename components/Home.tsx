@@ -1,33 +1,6 @@
-import { useState } from "react";
 import { Link } from "../router";
 import { mailingListHref, meetings } from "../data";
-import { Chirp, IconArrow, IconClose, IconUpRight, Photo, Words } from "./parts";
-
-function Banner() {
-  const [open, setOpen] = useState(true);
-  if (!open) return null;
-  return (
-    <div className="ban-slot">
-      <div className="ban-wrap">
-        <div className="ban-card">
-          <span className="ban-bar" aria-hidden="true" />
-          <Link className="ban" to="event-fall-hackathon">
-            <span className="ban-date"><span>Nov</span><b>7–8</b></span>
-            <span className="ban-txt">
-              <span className="eyebrow red">Upcoming</span>
-              <span className="t1">Fall Hackathon</span>
-              <span className="t2">Limited to 100 participants</span>
-            </span>
-            <span className="ban-go">Details <IconArrow /></span>
-          </Link>
-          <button type="button" className="ban-x" aria-label="Dismiss announcement" onClick={() => setOpen(false)}>
-            <IconClose size={18} />
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
+import { Chirp, IconUpRight, Photo, Words } from "./parts";
 
 const pillars = [
   { n: "01", t: "Build", d: "Student teams design and prototype neurotechnology, from games to prosthetics.", to: "projects" },
@@ -44,8 +17,6 @@ const perks = [
 export function Home() {
   return (
     <>
-      <Banner />
-
       <section>
         <div className="wrap hero-col">
           <h1 className="hero-h">
