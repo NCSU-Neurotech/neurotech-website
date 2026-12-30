@@ -34,7 +34,7 @@ export const officers: Person[] = [
   },
   {
     name: "Rayan Rao",
-    role: "Cofounder, R&D Lead",
+    role: "Cofounder, Co-President, R&D Lead",
     image: "/images/team/obama.webp",
     bio: "Rayan is a junior in Biomedical Engineering and the head of the R&D team. He is focusing on developing novel designs for affordable EEG headsets and adaptive switches to implement in Hilltop Home.",
     email: "rsrao2@ncsu.edu",
